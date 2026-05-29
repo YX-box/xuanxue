@@ -1,0 +1,296 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Winter</title>
+    <link href="https://fonts.googleapis.com/css?family=Oswald&display=swap" rel="stylesheet">
+    
+    
+ <link href="https://fonts.googleapis.com/css?family=Roboto+Condensed:300,300i,400,400i,700i" rel="stylesheet">
+    <style>
+    
+        *{
+            margin: 0;
+            padding: 0;
+        }
+.timeline {
+  display: flex;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  flex-direction: column;
+  max-width: 700px;
+  position: relative;
+}
+.timeline__content-title {
+  font-weight: normal;
+  font-size: 66px;
+  margin: -10px 0 0 0;
+  transition: 0.4s;
+  padding: 0 10px;
+  box-sizing: border-box;
+  font-family: 'Oswald', sans-serif;
+  color: #fff;
+}
+.timeline__content-desc {
+  margin: 0;
+  font-size: 13px;
+  box-sizing: border-box;
+  color: rgba(255, 255, 255, .7);
+  font-family: 'Roboto Condensed', sans-serif;
+  font-weight: normal;
+  line-height: 25px;
+}
+.timeline:before {
+  position: absolute;
+  left: 50%;
+  width: 2px;
+  height: 100%;
+  margin-left: -1px;
+  content: "";
+  background: rgba(255, 255, 255, .07);
+}
+@media only screen and (max-width: 767px) {
+  .timeline:before {
+    left: 40px;
+  }
+}
+.timeline-item {
+  padding: 40px 0;
+  opacity: 0.3;
+  filter: blur(2px);
+  transition: 0.5s;
+  box-sizing: border-box;
+  width: calc(50% - 40px);
+  display: flex;
+  position: relative;
+  transform: translateY(-80px);
+}
+.timeline-item:before {
+  content: attr(data-text);
+  letter-spacing: 3px;
+  width: 100%;
+  position: absolute;
+  color: rgba(255, 255, 255, .5);
+  font-size: 13px;
+  font-family: 'Pathway Gothic One', sans-serif;
+  border-left: 2px solid rgba(255, 255, 255, .5);
+  top: 70%;
+  margin-top: -5px;
+  padding-left: 15px;
+  opacity: 0;
+  right: calc(-100% - 56px);
+}
+.timeline-item:nth-child(even) {
+  align-self: flex-end;
+}
+.timeline-item:nth-child(even):before {
+  right: auto;
+  text-align: right;
+  left: calc(-100% - 56px);
+  padding-left: 0;
+  border-left: none;
+  border-right: 2px solid rgba(255, 255, 255, .5);
+  padding-right: 15px;
+}
+.timeline-item--active {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0px);
+}
+.timeline-item--active:before {
+  top: 50%;
+  transition: 0.3s all 0.2s;
+  opacity: 1;
+}
+.timeline-item--active .timeline__content-title {
+  margin: -50px 0 20px 0;
+}
+@media only screen and (max-width: 767px) {
+  .timeline-item {
+    align-self: baseline !important;
+    width: 100%;
+    padding: 0 30px 150px 80px;
+  }
+  .timeline-item:before {
+    left: 10px !important;
+    padding: 0 !important;
+    top: 50px;
+    text-align: center !important;
+    width: 60px;
+    border: none !important;
+  }
+  .timeline-item:last-child {
+    padding-bottom: 40px;
+  }
+}
+.timeline__img {
+  max-width: 100%;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, .4);
+}
+.timeline-container {
+  width: 100%;
+  position: relative;
+  padding: 80px 0;
+  transition: 0.3s ease 0s;
+  background-attachment: fixed;
+  background-size: cover;
+}
+.timeline-container:before {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+ background: rgba(0,0,0,0.4);
+  content: "";
+}
+.timeline-header {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 80px;
+  position: relative;
+}
+.timeline-header__title {
+  color: #fff;
+  font-size: 58px;
+  font-family: 'Oswald', sans-serif;
+  font-weight: normal;
+  margin: 0;
+}
+.timeline-header__subtitle {
+  color: rgba(255, 255, 255, .5);
+  font-family: 'Pathway Gothic One', sans-serif;
+  font-size: 16px;
+  letter-spacing: 5px;
+  margin: 10px 0 0 0;
+  font-weight: normal;
+}
+.demo-footer {
+  padding: 60px 0;
+  text-align: center;
+}
+.demo-footer a {
+  color: #999;
+  display: inline-block;
+  font-family: Cardo;
+}
+    </style>
+</head>
+<body>
+    <div class="timeline-container" id="timeline-1">
+        <div class="timeline-header">
+          <h2 class="timeline-header__title">24 SOLAR TERMS</h2>
+          <h2 style="color: white;">24节气</h2>
+          <h3 class="timeline-header__subtitle">WINTER</h3>
+          <h3 style="color: white;">冬</h3>
+        </div>
+      <a href="son-winter.html" style="text-decoration: none;">
+        <div class="timeline">
+          <div class="timeline-item" data-text="立冬-Winter Begins ">
+            <div class="timeline__content"><img class="timeline__img" src="子网images/立冬.jpg" />
+              <h2 class="timeline__content-title">8月7—9日</h2>
+              <p class="timeline__content-desc">立冬，是二十四节气中的第十九个节气。意味着冬天的开始，立冬后，日照时间将继续缩短，正午太阳高度继续降低。除全年无冬的华南沿海和长冬无夏的青藏高原外，各地的冬季并非都始于立冬日。</p>
+            </div>
+          </div>
+        </a>
+          <div class="timeline-item" data-text="小雪-Light Snow">
+            
+            <div class="timeline__content"><img class="timeline__img" src="子网images/小雪.jpg"/>
+              <h2 class="timeline__content-title">8月23日</h2>
+              <p class  ="timeline__content-desc">小雪，是二十四节气的第二十个节气。小雪物候为：“一候虹藏不见；二候天气上升地气下降；三候闭塞而成冬。” 天空中的阳气上升，地中的阴气下降，天地闭塞进入寒冬。</p>
+            </div>
+          </div>
+          
+          <div class="timeline-item" data-text="大雪-Great Snow">
+            <div class="timeline__content"><img class="timeline__img" src="子网images/大雪.jpg"/>
+              <h2 class="timeline__content-title">9月7日</h2>
+              <p class="timeline__content-desc">大雪，是二十四节气中的第二十一个节气。　大雪的到来，预示着天气更加寒冷。，在强冷空气前沿，冷暖空气交锋的地区，通常会降大雪，甚至暴雪，都是直接反映降水的节气。</p>
+              </div>
+          </div>
+      
+          <div class="timeline-item" data-text="冬至-Midwinter">
+            <div class="timeline__content"><img class="timeline__img" src="子网images/冬至.jpg"/>
+              <h2 class="timeline__content-title">9月23日</h2>
+              <p class="timeline__content-desc">冬至，是二十四节气中的第二十二个节气。冬至这天，太阳直射地面的位置到达一年的最南端，几乎直射南回归线，这一天北半球的白昼最短，且越往北越短，黑夜最长。</p>
+            </div>
+          </div>
+      
+          <div class="timeline-item" data-text="小寒-Lesser Cold">
+            <div class="timeline__content"><img class="timeline__img" src="子网images/小寒.jpg"/>
+              <h2 class="timeline__content-title">10月8-9日</h2>
+              <p class="timeline__content-desc">小寒，是二十四节气的第二十三个节气。小寒的到来，标志着天气进入一年中最寒冷的时节。大雁顺阴阳而迁移，此时阳气已动，大雁开始向北迁移；雉因感到阳气生长而鸣叫。</p>
+            </div>
+          </div>
+      
+          <div class="timeline-item" data-text="大寒-Severe Cold">
+            <div class="timeline__content"><img class="timeline__img" src="子网images/大寒.jpg"/>
+              <h2 class="timeline__content-title">10月23</h2>
+              <p class="timeline__content-desc">大寒，是二十四节气的第二十四个节气。大寒和小寒是表示寒冷程度的节气，鹰隼之类的猛禽，正处于捕食能力极强的状态，盘旋于空中到处寻找猎物，以补充能量。</p>
+            </div>
+          </div>
+          
+        
+        </div>
+      </div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+ <script>
+    
+    (function($) {
+  $.fn.timeline = function() {
+    var selectors = {
+      id: $(this),
+      item: $(this).find(".timeline-item"),
+      activeClass: "timeline-item--active",
+      img: ".timeline__img"
+    };
+    selectors.item.eq(0).addClass(selectors.activeClass);
+    selectors.id.css(
+      "background-image",
+      "url(" +
+        selectors.item
+          .first()
+          .find(selectors.img)
+          .attr("src") +
+        ")"
+    );
+    var itemLength = selectors.item.length;
+    $(window).scroll(function() {
+      var max, min;
+      var pos = $(this).scrollTop();
+      selectors.item.each(function(i) {
+        min = $(this).offset().top;
+        max = $(this).height() + $(this).offset().top;
+        var that = $(this);
+        if (i == itemLength - 2 && pos > min + $(this).height() / 2) {
+          selectors.item.removeClass(selectors.activeClass);
+          selectors.id.css(
+            "background-image",
+            "url(" +
+              selectors.item
+                .last()
+                .find(selectors.img)
+                .attr("src") +
+              ")"
+          );
+          selectors.item.last().addClass(selectors.activeClass);
+        } else if (pos <= max - 40 && pos >= min) {
+          selectors.id.css(
+            "background-image",
+            "url(" +
+              $(this)
+                .find(selectors.img)
+                .attr("src") +
+              ")"
+          );
+          selectors.item.removeClass(selectors.activeClass);
+          $(this).addClass(selectors.activeClass);
+        }
+      });
+    });
+  };
+})(jQuery);
+$("#timeline-1").timeline();
+    </script>
+</body>
+
+</html>

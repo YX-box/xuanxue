@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<script src="js/scrollreveal.js"></script>
+	<style type="text/css">
+		div{
+			width: 200px;
+			height: 200px;
+			background-color: pink;
+			margin: 20px;
+		}
+	</style>
+</head>
+<body>
+<div class="item-left">1</div>
+<div class="item-left">1</div>
+<div class="item-left">1</div>
+<div class="item-left">1</div>
+<div class="item">1</div>
+<div class="item">1</div>
+<div class="item">1</div>
+<div class="item">1</div>
+
+<script type="text/javascript">
+	ScrollReveal().reveal('.item',{
+		distance:'500px',
+		duration:500,
+		easing:'ease-out',
+		interval:100,
+		opacity:0,
+		origin:'right',
+		reset:true,
+	});
+	ScrollReveal().reveal('.item-left',{
+		distance:'500px',
+		duration:800,
+		easing:'ease-out',
+		interval:100,
+		opacity:0,
+		origin:'left',
+		reset:true,
+	});
+</script>
+</body>
+</html>
